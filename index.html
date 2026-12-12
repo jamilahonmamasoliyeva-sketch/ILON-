@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1220">
+  <title>ILON — Snake Arena</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="ILON bosh sahifa"><span class="brand-icon">I</span><span>ILON</span><small>ARENA</small></a>
+      <div class="stats">
+        <div class="stat"><span>DARAJA</span><b id="level">1</b></div>
+        <div class="stat"><span>UZUNLIK</span><b id="length">8</b></div>
+        <div class="stat"><span>YO‘Q QILINGAN</span><b id="kills">0</b></div>
+        <div class="stat"><span>TIRIK BOTLAR</span><b id="bots">100</b></div>
+      </div>
+      <button class="sound-btn" id="pauseBtn" title="Pauza" aria-label="Pauza">Ⅱ</button>
+    </header>
+
+    <section class="arena">
+      <canvas id="game" aria-label="ILON o‘yin maydoni"></canvas>
+      <div class="arena-tag"><span class="live-dot"></span> LIVE ARENA <i>•</i> 100 BOT</div>
+      <div class="leaderboard">
+        <div class="board-title">TOP ILONLAR</div>
+        <ol id="leaderboard"></ol>
+      </div>
+      <div class="overlay show" id="overlay">
+        <div class="modal">
+          <div class="modal-mark">I</div>
+          <p class="kicker">100 BOT • BATTLE ARENA</p>
+          <h1 id="modalTitle">ILON</h1>
+          <p id="modalText">Sichqonchani harakatlantirib iloningizni boshqaring. Ozuqa yeng, kattalashing va raqiblarni yo‘q qiling!</p>
+          <button class="primary" id="startBtn">O‘YINNI BOSHLASH <span>→</span></button>
+          <div class="modal-hint">MOUSE — YO‘NALISH <b>•</b> SPACE — TEZLASHISH</div>
+        </div>
+      </div>
+      <div class="toast" id="toast"></div>
+    </section>
+
+    <footer class="bottom">
+      <div class="help"><span class="mouse-icon">⌖</span> Sichqonchani yurgizing — ilon shu tomonga boradi</div>
+      <div class="help"><kbd>SPACE</kbd> Tezlashish <span class="divider">|</span> <kbd>ESC</kbd> Pauza</div>
+      <div class="mobile-help">Barmog‘ingizni maydon bo‘ylab suring • Tezlashish tugmasini bosib turing</div>
+    </footer>
+    <button class="boost" id="boostBtn" aria-label="Tezlashish">⚡</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
